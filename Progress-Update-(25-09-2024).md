@@ -1,0 +1,7 @@
+# 1. Concept Finalization:
+As mentioned earlier, the overall concept for the VR simulation has been defined. It mainly focuses on how an AV interacts with Cyclist/Pedestrian in shared urban spaces Also how it interacts with the driver/passenger inside as well. 
+
+## 2. Simulation Environment Setup
+* Gradually getting accustomed to the Unity interface and its tools. 
+* Successfully imported key objects such as cyclist and human models, which will be essential for this simulation of real-life interactions between the AV and road users.
+
