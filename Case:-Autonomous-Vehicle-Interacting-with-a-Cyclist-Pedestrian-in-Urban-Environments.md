@@ -1,7 +1,7 @@
 # Autonomous Vehicle Interacting with a Cyclist/Pedestrian in Urban Environments
 ## Situation:
 An autonomous vehicle (AV) is navigating through an urban street where cyclist/pedestrian share the road with vehicles. A cyclist is riding ahead in the same lane as the AV (Prior to this, he/she may ride in a bike lane, which accidentally is over. Thus, the cyclist must take a right turn and merge into the motor vehicle’s line). The AV must understand the cyclist's intentions and adjust its behaviour accordingly.
-This includes the signalling action for the cyclist from the AV to ensure that the cyclist is aware of the overtake maneuver (e.g. sound or visual signal). We want to stick to the a projected on the road image that will alert the cyclist/pedestrian of the AV’s overtake intentions.
+This includes the signalling action for the cyclist from the AV to ensure that the cyclist is aware of the overtake maneuver (e.g. sound or visual signal) and on the other side communication (through e.g. sound or visual signal) between driver/passenger and AV so the driver is also aware of the current situation and intentions. We want to stick to the a projected on the road image that will alert the cyclist/pedestrian of the AV’s overtake intentions.
 
 ## Societal Factors Involved:
 •	Non-Verbal Communication: Human drivers often rely on subtle cues like hand signals, body language, and eye contact to anticipate a cyclist's actions.
