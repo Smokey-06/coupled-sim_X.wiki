@@ -7,3 +7,4 @@ As mentioned earlier, the overall concept for the VR simulation has been defined
 * Learned the basics of how textures are applied to objects through creating new materials. Currently bike lane symbol material added and applied to a plane on the road to indicate bikelane.
  * Current problem: How to modify road/sidewalk model of 4 to 2 lane
 
+![image](https://github.com/user-attachments/assets/87780b0a-43e9-4e29-9b35-bc8903fa39e4)
