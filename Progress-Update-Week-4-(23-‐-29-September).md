@@ -5,5 +5,5 @@ As mentioned earlier, the overall concept for the VR simulation has been defined
 * Gradually getting accustomed to the Unity interface and its tools. 
 * Successfully imported key objects such as cyclist and human models, which will be essential for this simulation of real-life interactions between the AV and road users.
 * Learned the basics of how textures are applied to objects through creating new materials. Currently bike lane symbol material added and applied to a plane on the road to indicate bikelane.
- * Current issue: How to modify road/sidewalk model of 4 to 2 lane
+ * Current problem: How to modify road/sidewalk model of 4 to 2 lane
 
