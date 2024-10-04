@@ -6,4 +6,4 @@ Current tasks:
 
 Future tasks:
 * Modify the simulation world around the 4 lane (2 carlanes & 2 bikelanes) to 2 lane (only carlanes) cylcist scenario.
-* Modifying code and implement screen and ground projector animations on specific scene time. 
+* Implement screen and ground projector animations and modify simulation code to play on specific scene time. 
