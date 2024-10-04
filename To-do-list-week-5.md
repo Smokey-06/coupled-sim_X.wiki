@@ -1,7 +1,7 @@
 Current tasks:
-* Sidi: Implementing waypoints in simulation.
-* Andrei: Implementing AV-pedestrian interaction with laser projection on road surface.
-* Shravan: Working on cyclist physics and integrate
+* Sidi: Research how waypoints work and implementing waypoints in simulation with a demo object.
+* Andrei: Implementing AV-pedestrian interaction with laser projection on road surface coupled to car location.
+* Shravan: Working on cyclist physics and animations
 * Niranjan: Implementing screens in vehicle interior and understand how to control the screens to display colors, symbols, animations etc.
 
 Future tasks:
