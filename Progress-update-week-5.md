@@ -1,0 +1,1 @@
+This week the following progress has been made:
