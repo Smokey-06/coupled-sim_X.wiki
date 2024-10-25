@@ -11,3 +11,4 @@ Unfortunately struggled with the movement of the bicycle. Faced some challenges 
 
 ## 4. Trigger script development (Andrei)
 * Managed to write a working spotlight trigger script. Tried new projection concept ('waffle' road sign). New concept is glitching in Unity.
+* Also slow down and speed up triggers were added and scripted. (Deceleration script has some minor issues presumably related to speed settings)
