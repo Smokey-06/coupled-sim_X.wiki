@@ -8,3 +8,6 @@
 
 ## 3. Couldn't be able to run the bicycle
 Unfortunately struggled with the movement of the bicycle. Faced some challenges while adding physics and it didn't turn out well. But, at the same time I figured out the cycle path for the scenario. 
+
+## 4. Trigger script development (Andrei)
+* Managed to write a working spotlight trigger script. Tried new projection concept ('waffle' road sign). New concept is glitching in Unity.
