@@ -6,7 +6,7 @@
 * Figured out and used the HMI screen itself has a indication for the passengers in the vehicle
 * For the pedestrians and cyclist we have the projection from the car
 
-## 3. Couldn't be able to run the bicycle
+## 3. Couldn't be able to run the bicycle (Saai)
 Unfortunately struggled with the movement of the bicycle. Faced some challenges while adding physics and it didn't turn out well. But, at the same time I figured out the cycle path for the scenario. 
 
 ## 4. Trigger script development (Andrei)
