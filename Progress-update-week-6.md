@@ -8,3 +8,7 @@ Bikelanes addded to simulation
 
 ## 2. Indicating passenger inside the vehicle (Niranjan)
 * Try to give the passengers inside the vehicle a notification from the screen or alert them by using sound or blink the lights inside the car
+
+## 3. Importing and Adding Physics (Saai) 
+Did some modifications with bicycle dimensions and tried to added physics
+![WhatsApp Image 2024-10-25 at 09 51 05_7b376349](https://github.com/user-attachments/assets/199fb163-484a-47b4-bda8-89ba8d26a32b)
